@@ -1,0 +1,11 @@
+starting-balance: 1000
+pickaxe:
+  price: 250
+  uses: 5000
+shop:
+  diamond: 25000
+  iron_ingot: 500
+  golden_apple: 15000
+  obsidian: 2000
+  end_crystal: 5000
+  elytra: 5000000000

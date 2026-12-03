@@ -1,0 +1,16 @@
+name: KingMCCore
+version: 1.0.0
+main: net.kingmc.core.KingMCCore
+api-version: '1.21'
+author: KINGMC
+commands:
+  shop: {description: Open KingMC shop}
+  bal: {description: Check balance}
+  pay: {description: Pay a player}
+  shards: {description: Check shard balance}
+  shard: {description: Administer shards}
+  ah: {description: Auction house}
+  sell: {description: Sell held item}
+  kingpickaxe: {description: King 3x3 pickaxe}
+permissions:
+  kingmc.admin: {default: op}
